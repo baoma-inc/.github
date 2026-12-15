@@ -15,7 +15,7 @@
 <!-- STATS:BADGES:START -->
 <img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/members.svg" alt="团队成员 5" height="28">
 <img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/repos.svg" alt="仓库 6" height="28">
-<img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/languages.svg" alt="编程语言 12" height="28">
+<img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/languages.svg" alt="编程语言 13" height="28">
 <img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/followers.svg" alt="关注者 3" height="28">
 <img src="https://raw.githubusercontent.com/baoma-inc/.github/main/profile/assets/badges/since.svg" alt="创立于 2026" height="28">
 <!-- STATS:BADGES:END -->
@@ -134,15 +134,15 @@ graph TD
 
 <!-- LANGS:START -->
 ```text
-Kotlin       ████████████░░░░░░░░░░░░░░░░  41.9%  3.4 MB
-TypeScript   █████████░░░░░░░░░░░░░░░░░░░  31.9%  2.6 MB
-Go           ███████░░░░░░░░░░░░░░░░░░░░░  23.9%  1.9 MB
-Shell        █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.9%  78.8 KB
-Rust         █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.5%  45.1 KB
-JavaScript   █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.3%  23.1 KB
-CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.1%  12.3 KB
-Go Template  █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.1%  9.8 KB
-Other        █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.2%  18.8 KB
+TypeScript  ████████████░░░░░░░░░░░░░░░░  43.3%  4.3 MB
+Kotlin      ██████████░░░░░░░░░░░░░░░░░░  34.7%  3.4 MB
+Go          ██████░░░░░░░░░░░░░░░░░░░░░░  19.8%  1.9 MB
+Shell       █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.8%  81.3 KB
+Rust        █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.4%  45.1 KB
+PLpgSQL     █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.2%  24.5 KB
+JavaScript  █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.2%  23.9 KB
+CSS         █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.1%  13.9 KB
+Other       █░░░░░░░░░░░░░░░░░░░░░░░░░░░   0.3%  30.3 KB
 ```
 <!-- LANGS:END -->
 
